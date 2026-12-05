@@ -1,0 +1,84 @@
+/* Clean & Free Up Storage: privacy and support pages. No web fonts, no
+   external resources; system font, light and dark from the system setting. */
+:root {
+  color-scheme: light dark;
+  --bg: #ffffff;
+  --text: #1c1c1e;
+  --muted: #5b5b60;
+  --accent: #1a7f8c;
+  --card: #f2f5f6;
+  --line: #d9e1e4;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f1416;
+    --text: #eef2f3;
+    --muted: #a5adb0;
+    --accent: #6fd0dc;
+    --card: #182124;
+    --line: #2a373b;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+
+main {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem 3rem;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  margin-bottom: 1.25rem;
+}
+
+header img {
+  width: 56px;
+  height: 56px;
+  border-radius: 13px;
+  flex: none;
+}
+
+header .name { font-weight: 600; font-size: 1.1rem; }
+
+nav { font-size: 0.95rem; }
+nav a { margin-right: 1rem; }
+
+h1 { font-size: 1.7rem; line-height: 1.25; margin: 1.2rem 0 0.4rem; }
+h2 { font-size: 1.2rem; margin: 2rem 0 0.4rem; }
+h3 { font-size: 1.05rem; margin: 1.4rem 0 0.2rem; }
+
+a { color: var(--accent); }
+
+.muted { color: var(--muted); }
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 0.9rem 1.1rem;
+  margin: 1rem 0;
+}
+
+ul { padding-left: 1.25rem; }
+li { margin: 0.25rem 0; }
+
+footer {
+  margin-top: 3rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+  font-size: 0.9rem;
+  color: var(--muted);
+}
